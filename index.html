@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MI POLLITO - Menú de Logros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- GRANJA DE ANIMALITOS PIXEL DISPERSOS EN LA PANTALLA -->
+  <div class="pixel-farm-layer">
+    <!-- Cerdito -->
+    <svg class="farm-animal pet-pig decor-top-left" viewBox="0 0 100 100">
+      <rect x="20" y="30" width="60" height="40" fill="#ffb6c1"/>
+      <rect x="15" y="20" width="15" height="15" fill="#ff8da1"/>
+      <rect x="70" y="20" width="15" height="15" fill="#ff8da1"/>
+      <rect x="30" y="40" width="8" height="8" fill="#000"/>
+      <rect x="62" y="40" width="8" height="8" fill="#000"/>
+      <rect x="40" y="50" width="20" height="12" fill="#ff708d"/>
+      <rect x="44" y="54" width="4" height="4" fill="#000"/>
+      <rect x="52" y="54" width="4" height="4" fill="#000"/>
+      <rect x="25" y="70" width="10" height="15" fill="#ff8da1"/>
+      <rect x="65" y="70" width="10" height="15" fill="#ff8da1"/>
+    </svg>
+
+    <!-- Vaca -->
+    <svg class="farm-animal pet-cow decor-top-right" viewBox="0 0 100 100">
+      <rect x="20" y="30" width="60" height="40" fill="#ffffff"/>
+      <rect x="25" y="35" width="20" height="15" fill="#000"/>
+      <rect x="55" y="45" width="20" height="20" fill="#000"/>
+      <rect x="15" y="20" width="10" height="10" fill="#ffcc00"/>
+      <rect x="75" y="20" width="10" height="10" fill="#ffcc00"/>
+      <rect x="30" y="40" width="6" height="8" fill="#000"/>
+      <rect x="64" y="40" width="6" height="8" fill="#000"/>
+      <rect x="35" y="52" width="30" height="15" fill="#ffb6c1"/>
+      <rect x="40" y="57" width="4" height="4" fill="#000"/>
+      <rect x="56" y="57" width="4" height="4" fill="#000"/>
+      <rect x="25" y="70" width="10" height="15" fill="#000"/>
+      <rect x="65" y="70" width="10" height="15" fill="#000"/>
+    </svg>
+
+    <!-- Cabra -->
+    <svg class="farm-animal pet-goat decor-mid-left" viewBox="0 0 100 100">
+      <rect x="25" y="35" width="50" height="35" fill="#d3d3d3"/>
+      <rect x="20" y="15" width="8" height="20" fill="#8b5a2b"/>
+      <rect x="72" y="15" width="8" height="20" fill="#8b5a2b"/>
+      <rect x="30" y="42" width="6" height="6" fill="#000"/>
+      <rect x="64" y="42" width="6" height="6" fill="#000"/>
+      <rect x="42" y="65" width="16" height="12" fill="#aa9988"/>
+      <rect x="30" y="70" width="8" height="18" fill="#555"/>
+      <rect x="62" y="70" width="8" height="18" fill="#555"/>
+    </svg>
+
+    <!-- Oveja -->
+    <svg class="farm-animal pet-sheep decor-mid-right" viewBox="0 0 100 100">
+      <rect x="20" y="25" width="60" height="45" fill="#ffffff"/>
+      <rect x="15" y="30" width="70" height="35" fill="#ffffff"/>
+      <rect x="35" y="38" width="30" height="25" fill="#222"/>
+      <rect x="40" y="44" width="4" height="4" fill="#fff"/>
+      <rect x="56" y="44" width="4" height="4" fill="#fff"/>
+      <rect x="28" y="70" width="10" height="15" fill="#222"/>
+      <rect x="62" y="70" width="10" height="15" fill="#222"/>
+    </svg>
+
+    <!-- Gato -->
+    <svg class="farm-animal pet-cat decor-bot-left" viewBox="0 0 100 100">
+      <rect x="30" y="40" width="40" height="35" fill="#ff8800"/>
+      <rect x="25" y="25" width="12" height="18" fill="#ff8800"/>
+      <rect x="63" y="25" width="12" height="18" fill="#ff8800"/>
+      <rect x="35" y="48" width="6" height="6" fill="#00ffcc"/>
+      <rect x="59" y="48" width="6" height="6" fill="#00ffcc"/>
+      <rect x="47" y="58" width="6" height="4" fill="#ff3366"/>
+      <rect x="70" y="60" width="15" height="8" fill="#ff8800"/>
+    </svg>
+
+    <!-- Perro -->
+    <svg class="farm-animal pet-dog decor-bot-right" viewBox="0 0 100 100">
+      <rect x="25" y="35" width="50" height="35" fill="#a52a2a"/>
+      <rect x="18" y="35" width="12" height="22" fill="#5c1616"/>
+      <rect x="70" y="35" width="12" height="22" fill="#5c1616"/>
+      <rect x="33" y="45" width="6" height="6" fill="#000"/>
+      <rect x="61" y="45" width="6" height="6" fill="#000"/>
+      <rect x="44" y="53" width="12" height="8" fill="#000"/>
+      <rect x="30" y="70" width="10" height="15" fill="#5c1616"/>
+      <rect x="60" y="70" width="10" height="15" fill="#5c1616"/>
+    </svg>
+
+    <!-- Gallo -->
+    <svg class="farm-animal pet-rooster decor-far-left" viewBox="0 0 100 100">
+      <rect x="40" y="15" width="20" height="12" fill="#ff0000"/>
+      <rect x="35" y="27" width="30" height="45" fill="#008080"/>
+      <rect x="20" y="35" width="15" height="25" fill="#ffcc00"/>
+      <rect x="40" y="35" width="6" height="6" fill="#000"/>
+      <rect x="60" y="38" width="12" height="8" fill="#ff9900"/>
+      <rect x="40" y="72" width="6" height="15" fill="#ff9900"/>
+      <rect x="54" y="72" width="6" height="15" fill="#ff9900"/>
+    </svg>
+
+    <!-- Gallina -->
+    <svg class="farm-animal pet-hen decor-far-right" viewBox="0 0 100 100">
+      <rect x="42" y="20" width="16" height="10" fill="#ff0000"/>
+      <rect x="30" y="30" width="40" height="40" fill="#ffffff"/>
+      <rect x="38" y="38" width="6" height="6" fill="#000"/>
+      <rect x="65" y="40" width="10" height="8" fill="#ff9900"/>
+      <rect x="35" y="70" width="6" height="15" fill="#ff9900"/>
+      <rect x="55" y="70" width="6" height="15" fill="#ff9900"/>
+    </svg>
+
+    <!-- Buitre UAAAN -->
+    <svg class="farm-animal pet-vulture decor-vulture" viewBox="0 0 100 100">
+      <rect x="35" y="20" width="30" height="18" fill="#e6d8ad"/>
+      <rect x="25" y="38" width="50" height="35" fill="#222222"/>
+      <rect x="10" y="30" width="20" height="20" fill="#111111"/>
+      <rect x="70" y="30" width="20" height="20" fill="#111111"/>
+      <rect x="40" y="26" width="6" height="6" fill="#ff0000"/>
+      <rect x="60" y="28" width="16" height="10" fill="#ff9900"/>
+      <rect x="35" y="73" width="8" height="12" fill="#ffcc00"/>
+      <rect x="57" y="73" width="8" height="12" fill="#ffcc00"/>
+    </svg>
+  </div>
+
+  <div class="pixel-container">
+    
+    <!-- ENCABEZADO CON MENÚ DE NAVEGACIÓN -->
+    <header class="header-section pixel-box">
+      <div class="top-header-row">
+        <h1 class="page-title">MI POLLITO</h1>
+        
+        <nav class="header-nav">
+          <a href="#lore" class="nav-btn">HISTORIA</a>
+          <a href="#stats" class="nav-btn">STATS</a>
+          <a href="#logros" class="nav-btn">LOGROS</a>
+          <a href="#pendientes" class="nav-btn">PENDIENTES</a>
+          <a href="#pilares" class="nav-btn">PILARES</a>
+        </nav>
+      </div>
+
+      <p class="page-subtitle">Bienvenid@ al apartado de información sobre una persona muy especial.</p>
+      
+      <!-- AVATAR POLLITO -->
+      <div class="avatar-container">
+        <svg class="pixel-chick floating-anim" viewBox="0 0 100 100" width="160" height="160">
+          <rect x="25" y="10" width="15" height="15" fill="#ff77a8" />
+          <rect x="60" y="10" width="15" height="15" fill="#ff77a8" />
+          <rect x="40" y="15" width="20" height="15" fill="#ff3377" />
+          <rect x="45" y="20" width="10" height="10" fill="#fff" />
+          
+          <rect x="30" y="25" width="40" height="10" fill="#fec02f" />
+          <rect x="20" y="35" width="60" height="40" fill="#fec02f" />
+          <rect x="25" y="75" width="50" height="10" fill="#fec02f" />
+          
+          <rect x="35" y="45" width="8" height="12" fill="#000" />
+          <rect x="57" y="45" width="8" height="12" fill="#000" />
+          <rect x="37" y="47" width="4" height="4" fill="#fff" />
+          <rect x="59" y="47" width="4" height="4" fill="#fff" />
+          
+          <rect x="25" y="55" width="8" height="6" fill="#ff99b5" />
+          <rect x="67" y="55" width="8" height="6" fill="#ff99b5" />
+          
+          <rect x="44" y="57" width="12" height="8" fill="#ff6600" />
+          
+          <rect x="35" y="85" width="8" height="10" fill="#ff6600" />
+          <rect x="57" y="85" width="8" height="10" fill="#ff6600" />
+          <rect x="30" y="92" width="15" height="4" fill="#ff6600" />
+          <rect x="55" y="92" width="15" height="4" fill="#ff6600" />
+        </svg>
+      </div>
+    </header>
+
+    <!-- DATOS DEL PERSONAJE -->
+    <section id="lore" class="character-info-section pixel-box">
+      <h2 class="section-title">DATOS DEL PERSONAJE</h2>
+      <div class="lore-card">
+        <p class="lore-text">
+          Pollito es un ser valiente y muy inteligente, de estatura promedio entre los pollitos. En su pasado enfrentó diferentes retos y dificultades, por lo que fortaleció sus plumas y rompió el cascarón que la mantenía aislada.
+        </p>
+        <p class="lore-text">
+          Entre sus pasatiempos favoritos están los juegos y el deporte. Ahora enfrenta una nueva aventura en busca de convertirse en una gran mamá gallina a cargo de su propia granja lejos de casa... <br><br>
+          <span class="highlight-text">¿Podrá cumplir sus sueños?...</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ESTADÍSTICAS -->
+    <section id="stats" class="stats-section pixel-box">
+      <h2 class="section-title">ESTADÍSTICAS DE JUGADOR <span class="heart-icon">❤❤❤</span></h2>
+      <div class="stats-grid">
+        
+        <div class="stat-item">
+          <div class="stat-header"><span>Belleza</span> <span>10 / 10</span></div>
+          <div class="bar-bg"><div class="bar-fill fill-pink" style="width: 100%;"></div></div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-header"><span>Inteligencia</span> <span>9.6 / 10</span></div>
+          <div class="bar-bg"><div class="bar-fill fill-blue" style="width: 96%;"></div></div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-header"><span>Empatía</span> <span>10 / 10</span></div>
+          <div class="bar-bg"><div class="bar-fill fill-green" style="width: 100%;"></div></div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-header"><span>Resistencia</span> <span>8.4 / 10</span></div>
+          <div class="bar-bg"><div class="bar-fill fill-orange" style="width: 84%;"></div></div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-header"><span>Fuerza</span> <span>7.9 / 10</span></div>
+          <div class="bar-bg"><div class="bar-fill fill-purple" style="width: 79%;"></div></div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-header"><span>Determinación</span> <span>10 / 10</span></div>
+          <div class="bar-bg"><div class="bar-fill fill-yellow" style="width: 100%;"></div></div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-header"><span>Suerte</span> <span>6.7 / 10</span></div>
+          <div class="bar-bg"><div class="bar-fill fill-cyan" style="width: 67%;"></div></div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-header"><span>Salud</span> <span>8.0 / 10</span></div>
+          <div class="bar-bg"><div class="bar-fill fill-red" style="width: 80%;"></div></div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-header"><span>Habilidad</span> <span>9.2 / 10</span></div>
+          <div class="bar-bg"><div class="bar-fill fill-gold" style="width: 92%;"></div></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LOGROS DESBLOQUEADOS -->
+    <section id="logros" class="achievements-section pixel-box">
+      <h2 class="section-title">LOGROS DESBLOQUEADOS ✨</h2>
+      <p class="hint-text">(Toca o pasa el cursor para girar y leer la descripción)</p>
+      
+      <div class="cards-grid">
+        
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-gold">
+            <div class="flip-card-front">
+              <span class="card-title-top">Mamá gallina</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Cuida de más de 10 pollitos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-blue">
+            <div class="flip-card-front">
+              <span class="card-title-top">No en mi guardia</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Logra salvar al menos un pollito enfermo.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-red">
+            <div class="flip-card-front">
+              <span class="card-title-top">Respeta el rango</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Obtén el rango heroico en el poderoso Free Fire.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-orange">
+            <div class="flip-card-front">
+              <span class="card-title-top">¡Dattebayo!</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Haz cosplay al menos una vez.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-green">
+            <div class="flip-card-front">
+              <span class="card-title-top">Mi esfuerzo</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Estudia todo un año.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-purple">
+            <div class="flip-card-front">
+              <span class="card-title-top">Explosión de curiosidad</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Lee por primera vez "Hábitos Atómicos".</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-pink">
+            <div class="flip-card-front">
+              <span class="card-title-top">Mi rutina</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Completa una rutina de ejercicios y ve al gym por un tiempo.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-cyan">
+            <div class="flip-card-front">
+              <span class="card-title-top">Amolada</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Sobrevive a las muelas del juicio.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-red">
+            <div class="flip-card-front">
+              <span class="card-title-top">Espíritu de lucha</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Toma clases de box.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-gold">
+            <div class="flip-card-front">
+              <span class="card-title-top">Armas blancas registradas</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Aprende a vendar las manos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-orange">
+            <div class="flip-card-front">
+              <span class="card-title-top">No oí la campana</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Sobrevive a tu primer sparring.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-green">
+            <div class="flip-card-front">
+              <span class="card-title-top">Son míos</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Compra guantes de box.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-blue">
+            <div class="flip-card-front">
+              <span class="card-title-top">Crecen tan rápido</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Logra tener aprendices.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-purple">
+            <div class="flip-card-front">
+              <span class="card-title-top">Sin piedad</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Juega uno No Mercy por primera vez.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-pink">
+            <div class="flip-card-front">
+              <span class="card-title-top">¿Cómo se mueve el caballo?</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Juega una partida de ajedrez.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-cyan">
+            <div class="flip-card-front">
+              <span class="card-title-top">Mmmm chocolate</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Obtén maquillaje temático al menos una vez.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-red">
+            <div class="flip-card-front">
+              <span class="card-title-top">Eso casi me mata</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Sobrevive a momentos difíciles varias veces y no te rindas.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-gold">
+            <div class="flip-card-front">
+              <span class="card-title-top">Heroína nacional</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Logra clasificar en un examen de nivel nacional.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-orange">
+            <div class="flip-card-front">
+              <span class="card-title-top">El peso en mis hombros</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Enorgullece a los que te quieren.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-green">
+            <div class="flip-card-front">
+              <span class="card-title-top">Y no han visto nada</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Demuestra lo que puedes hacer a los que no creían en ti.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-blue">
+            <div class="flip-card-front">
+              <span class="card-title-top">Mi lugar feliz</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Completa una etapa de tu vida en una tiendita.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-purple">
+            <div class="flip-card-front">
+              <span class="card-title-top">Ahora soy legal</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Obtén el Minecraft de manera legal.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-pink">
+            <div class="flip-card-front">
+              <span class="card-title-top">Amo los cubitos</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Arma un Lego.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-cyan">
+            <div class="flip-card-front">
+              <span class="card-title-top">Ahora te toca a ti</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Maquilla y arregla a alguien.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-gold">
+            <div class="flip-card-front">
+              <span class="card-title-top">En los cielos</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Vuela en avión por primera vez.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-red">
+            <div class="flip-card-front">
+              <span class="card-title-top">Estamos perdidaaas</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Sobrevive a la desorientación de una gran ciudad.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-green">
+            <div class="flip-card-front">
+              <span class="card-title-top">Mis colegas</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Haz nuevos amigos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-orange">
+            <div class="flip-card-front">
+              <span class="card-title-top">Pollito viajero</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Conoce nuevos lugares.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-pink">
+            <div class="flip-card-front">
+              <span class="card-title-top">Combina conmigo</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Logra que te regalen flores.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-purple">
+            <div class="flip-card-front">
+              <span class="card-title-top">Su inspiración</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Logra que te escriban un libro.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-blue">
+            <div class="flip-card-front">
+              <span class="card-title-top">Inspiración tecnológica</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Logra que te dediquen una página web.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner card-gold">
+            <div class="flip-card-front">
+              <span class="card-title-top">Sin esfuerzo</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-description">Sé la niña más linda que hay.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- POR COMPLETAR -->
+    <section id="pendientes" class="pending-section pixel-box">
+      <h2 class="section-title">POR COMPLETAR 🔒</h2>
+      <p class="hint-text">(Toca para intentar desbloquear)</p>
+
+      <div class="cards-grid">
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Vamos empezando</div>
+            <div class="card-desc-locked">Completa un semestre en la UAAAN.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Tampoco hay que presumir cabo</div>
+            <div class="card-desc-locked">Obtén un buen promedio en la UAAAN.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Ese es mi buitre</div>
+            <div class="card-desc-locked">Obtén una beca en la UAAAN.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Mi mejor versión</div>
+            <div class="card-desc-locked">Completa un año en la UAAAN.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">I'm sorry, I don't speak Spanish</div>
+            <div class="card-desc-locked">Mejora en el inglés.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Sin dormir en roblox</div>
+            <div class="card-desc-locked">Completa 99 noches.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">5 nights at freddys</div>
+            <div class="card-desc-locked">Completa la colección de 4 peluches: obtén 4 peluches de FNAF.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Mi inicial</div>
+            <div class="card-desc-locked">Juega Pokémon por primera vez.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Es una sorpresa</div>
+            <div class="card-desc-locked">Es una sorpresa.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Eres una buena persona</div>
+            <div class="card-desc-locked">Evita culparte.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Respira</div>
+            <div class="card-desc-locked">Trata de no enojarte con el autor de la página.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Una pausa y continuamos</div>
+            <div class="card-desc-locked">Regresa a casa.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Toda una leyenda</div>
+            <div class="card-desc-locked">Completa la carrera de Médico Veterinario Zootecnista.</div>
+          </div>
+        </div>
+
+        <div class="shake-card" tabindex="0">
+          <div class="shake-card-inner">
+            <div class="card-title-locked">Mis sueños</div>
+            <div class="card-desc-locked">Logra obtener una granja.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOS 4 PILARES -->
+    <section id="pilares" class="pillars-section pixel-box">
+      <h2 class="section-title">LOS 4 PILARES</h2>
+      
+      <div class="pillars-container">
+        <div class="pillar-card">
+          <h3 class="pillar-title">1. Dormir bien:</h3>
+          <p class="pillar-text">Ayuda a mantener estable tu barra de vida, evita desorientación y mal humor.</p>
+        </div>
+
+        <div class="pillar-card">
+          <h3 class="pillar-title">2. Comer bien:</h3>
+          <p class="pillar-text">Recomendable al menos 3 veces al día, restaura barra de energía y evita problemas digestivos.</p>
+        </div>
+
+        <div class="pillar-card">
+          <h3 class="pillar-title">3. Ocuparte en algo:</h3>
+          <p class="pillar-text">Cumplir con tareas diarias mantiene objetivos y le da un propósito a la vida.</p>
+        </div>
+
+        <div class="pillar-card">
+          <h3 class="pillar-title">4. Hablar con alguien:</h3>
+          <p class="pillar-text">El ser humano es social por naturaleza, convivir y compartir tus problemas ayuda a liberarte. <br><br><strong class="warning-text">ADVERTENCIA: Elige con cuidado con quién hacerlo.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACERCA DE LA PÁGINA -->
+    <section class="about-section pixel-box">
+      <h2 class="section-title">ACERCA DE LA PÁGINA</h2>
+      <ul class="about-list">
+        <li><span>•</span> Página dedicada a una persona especial.</li>
+        <li><span>•</span> <strong>Objetivo:</strong> Guardar sus logros.</li>
+        <li><span>•</span> Ver su evolución.</li>
+        <li><span>•</span> Tips y recomendaciones.</li>
+      </ul>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer-section">
+      <p>Página creada por YAHIR EPJ</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
